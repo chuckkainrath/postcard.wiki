@@ -1,1 +1,1 @@
-![](https://github.com/chuckkainrath/postcard/blob/main/Postcard-DB-Schema.pdf)
+![Database Schema](https://github.com/chuckkainrath/postcard/blob/main/Postcard-DB-Schema.pdf)
