@@ -8,6 +8,7 @@
 
 ## Postcard Routes
 | Method | Route | Purpose |
+| -------------- | ----------- | --------------------- |
 | GET   | /postcards | Get all postcards |
 | GET   | /postcards/:postcard_id | Get a single postcard |
 | POST | /postcards | Post a postcard |
