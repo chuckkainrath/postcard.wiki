@@ -7,4 +7,3 @@
 | /photos | Main page |
 | /profile/:user_id | Profile page |
 | /create-postcard | Postcard creation page |
-| /photos/liked | Bonus: Liked photos |
