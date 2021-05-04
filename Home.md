@@ -8,3 +8,5 @@ Welcome to the postcard wiki!
 
 [Frontend Routes](https://github.com/chuckkainrath/postcard/wiki/Frontend-Routes)
 
+[Wireframes](https://github.com/chuckkainrath/postcard/wiki/Wireframes)
+
