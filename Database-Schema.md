@@ -1,1 +1,1 @@
-![](https://drive.google.com/file/d/1J-86kjrQDBAij7evIAmQWvCwC70GQvhu/view)
+![](https://github.com/chuckkainrath/postcard/blob/main/Postcard-DB-Schema.pdf)
