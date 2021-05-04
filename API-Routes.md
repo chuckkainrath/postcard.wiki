@@ -20,4 +20,15 @@
 | GET            | /users/:user_id| Get a users profile info and photos |
 
 ## Bonus - Likes
-| Method | 
+| Method | Route | Purpose |
+| -------------- | ----------- | --------------------- |
+| GET | /likes   | Get images a user has liked |
+| POST | /likes/:photo_id | Like an image |
+| DELETE | /likes/:photo_id | Unlike an image |
+
+## Bonus - Followers
+| Method | Route | Purpose |
+| -------------- | ----------- | --------------------- |
+| GET  | /followers | Get all users a person is following |
+| POST | /followers/:user_id | Follow a user |
+| DELETE | /followers/:user_id | Unfollow a user |
