@@ -11,7 +11,7 @@
 * Users can select their own photo or a public photo to create a postcard.
 * Users can customize their photos with text.
 * Users can write a message and address that will be displayed on the back of the postcard.
-* Users can download (and possibly send) the postcards so that they can share it with others.
+* Users can download (or possibly send) the postcards so that they can share it with others.
 
 ## Bonus - Likes
 * Users can like/unlike public photos on the main page.
