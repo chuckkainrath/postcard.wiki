@@ -1,1 +1,1 @@
-![Database Schema](https://drive.google.com/file/d/1J-86kjrQDBAij7evIAmQWvCwC70GQvhu)
+![Database Schema](https://drive.google.com/file/d/1J-86kjrQDBAij7evIAmQWvCwC70GQvhu/view)
