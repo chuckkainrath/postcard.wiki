@@ -1,1 +1,1 @@
-![Schema Image](https://drive.google.com/uc?export=view&id=1J-86kjrQDBAij7evIAmQWvCwC70GQvhu)
+![Schema Image](https://doc-0s-8o-docs.googleusercontent.com/docs/securesc/rjvfthvn9s57lbalv5cjfcf8qet40j40/4hndeol22c1af89u5vh9p4323jqgrd48/1620146100000/00008665793604773287/00008665793604773287/1J-86kjrQDBAij7evIAmQWvCwC70GQvhu?e=view&authuser=0)
